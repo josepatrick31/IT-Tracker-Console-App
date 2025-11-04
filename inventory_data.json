@@ -1,0 +1,32 @@
+[
+  {
+    "asset_tag": "PC-001",
+    "location": "AU Office",
+    "type": "Desktop",
+    "status": "In Use"
+  },
+  {
+    "asset_tag": "MON-045",
+    "location": "PH Remote",
+    "type": "Monitor",
+    "status": "Available"
+  },
+  {
+    "asset_tag": "LAP-003",
+    "location": "Marketing AU",
+    "type": "Laptop",
+    "status": "Maintenance"
+  },
+  {
+    "asset_tag": "JET-D-OJOYJ",
+    "location": "Retired",
+    "type": "Desktop",
+    "status": "Retired"
+  },
+  {
+    "asset_tag": "JET-D-BANALON",
+    "location": "PH DGT",
+    "type": "Laptop",
+    "status": "Available"
+  }
+]
